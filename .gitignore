@@ -1,0 +1,21 @@
+# Environment variables with secrets
+.env
+
+# Docker volumes (local development)
+volumes/
+
+# Backups
+*.sql
+*.tar.gz
+*.backup
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
