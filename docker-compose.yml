@@ -40,6 +40,12 @@ services:
       replicas: 1
       restart_policy:
         condition: any
+    healthcheck:
+      test: ['CMD-SHELL', 'wget --spider -q http://localhost:5678/healthz || exit 1']
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
     # No ports exposed to host - access only through Cloudflare Tunnel
 
   cloudflared:
